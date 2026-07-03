@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Real-Time Chat Application</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+
+<script src="/socket.io/socket.io.js"></script>
+
+</head>
+
+<body>
+
+<!-- ================= LOGIN PAGE ================= -->
+
+<div id="loginPage" class="login-container">
+
+<div class="login-card">
+
+<h1>💬 ChatSphere</h1>
+
+<p>Connect with everyone instantly.</p>
+
+<input
+type="text"
+id="username"
+placeholder="Enter your username"
+/>
+
+<input
+type="text"
+id="room"
+placeholder="Enter Room Name"
+/>
+
+<button id="joinBtn">
+Join Chat
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= CHAT PAGE ================= -->
+
+<div id="chatPage" class="chat-container hidden">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>ChatSphere</h2>
+
+</div>
+
+<div class="profile">
+
+<div class="avatar">
+<i class="fa-solid fa-user"></i>
+</div>
+
+<h3 id="myName">User</h3>
+
+</div>
+
+<hr>
+
+<h4>Online Users</h4>
+
+<ul id="users">
+
+</ul>
+
+<hr>
+
+<button id="newRoom">
+<i class="fa-solid fa-plus"></i>
+Create Room
+</button>
+
+<button id="logout">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</div>
+
+<!-- Chat Section -->
+
+<div class="chat-area">
+
+<div class="chat-header">
+
+<div>
+
+<h2 id="roomTitle">
+General Room
+</h2>
+
+<p>Real-Time Messaging</p>
+
+</div>
+
+<div class="status">
+
+<span class="online-dot"></span>
+
+Online
+
+</div>
+
+</div>
+
+<!-- Messages -->
+
+<div id="messages" class="messages">
+
+</div>
+
+<!-- Typing -->
+
+<div id="typing" class="typing">
+
+</div>
+
+<!-- Message Box -->
+
+<div class="message-box">
+
+<input
+
+type="text"
+
+id="messageInput"
+
+placeholder="Type your message..."
+
+autocomplete="off"
+
+>
+
+<button id="sendBtn">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
